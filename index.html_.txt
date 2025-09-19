@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Perfume - Enlaces</title>
+    <style>
+        body { font-family: Arial; text-align: center; padding: 50px; background-color: #f7f7f7; }
+        .logo { width: 150px; margin-bottom: 20px; }
+        .button { display: block; width: 200px; margin: 15px auto; padding: 15px; background-color: #ff6f61; color: white; text-decoration: none; border-radius: 10px; font-size: 18px; }
+        .button:hover { background-color: #ff3b2e; }
+    </style>
+</head>
+<body>
+    <img src="logo.png" alt="Logo" class="logo">
+    <h1>Bienvenido a Nova Perfume</h1>
+    <a href="https://www.instagram.com/novaperfumeriaec" class="button" target="_blank">Instagram</a>
+    <a href="https://wa.me/593987915246" class="button" target="_blank">WhatsApp</a>
+    <a href="https://www.facebook.com/share/167MnWq4R5/" class="button" target="_blank">Facebook</a>
+</body>
+</html>
